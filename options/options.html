@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="options">
+    <h1>GitMarshmallows Settings</h1>
+
+    <div class="setting">
+      <label for="polling-interval">Polling interval</label>
+      <div class="setting-control">
+        <input type="range" id="polling-interval" min="30" max="600" step="30" value="60">
+        <span id="interval-label">60s</span>
+      </div>
+      <p class="hint">How often to check githubstatus.com (30s &ndash; 10min)</p>
+    </div>
+
+    <div class="setting">
+      <label>
+        <input type="checkbox" id="disable-animation">
+        Disable fire animation for critical outages
+      </label>
+      <p class="hint">Uses a static red glow instead of the flickering animation</p>
+    </div>
+
+    <div id="saved-msg" class="saved-msg">Settings saved</div>
+  </div>
+  <script src="options.js"></script>
+</body>
+</html>
